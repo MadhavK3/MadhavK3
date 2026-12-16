@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Experience: GatiGo Pink, PCCOE R&amp;D Cell, Techfest IIT Bombay">
+  <defs>
+    <linearGradient id="bg-e" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131B2E"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse { animation: pu 2s ease-in-out infinite }
+    @keyframes pu { 0%, 100% { opacity: 1 } 50% { opacity: .35 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+
+  <!-- Card 1: GatiGo Pink -->
+  <g transform="translate(0, 6)">
+    <rect width="384" height="168" rx="14" fill="url(#bg-e)" stroke="#38BDF8" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle class="pulse" cx="24" cy="28" r="4.5" fill="#38BDF8"/>
+    <text x="38" y="32" fill="#38BDF8" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">SEP 2026 – NOV 2026</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="19" font-weight="800">Lead Dev — GatiGo Pink</text>
+    <text x="20" y="90" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">4-app EV ride-hailing platform (Flutter/TS)</text>
+    <text x="20" y="112" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">GCP Cloud Functions Gen 2 · Sub-3s GPS</text>
+    <text x="20" y="144" fill="#10B981" font-family="'Cascadia Code', monospace" font-size="12" font-weight="700">10,000+ drivers tested · 3 languages</text>
+  </g>
+
+  <!-- Card 2: PCCOE R&D Cell (KrishiMitra) -->
+  <g transform="translate(408, 6)">
+    <rect width="384" height="168" rx="14" fill="url(#bg-e)" stroke="#10B981" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle class="pulse" cx="24" cy="28" r="4.5" fill="#10B981"/>
+    <text x="38" y="32" fill="#10B981" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">MAY 2026 – JUL 2026</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="19" font-weight="800">IoT &amp; AI Intern — PCCOE R&amp;D</text>
+    <text x="20" y="90" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">KrishiMitra (INR 1.5L funded agri-tech)</text>
+    <text x="20" y="112" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">ESP32/RS485 + FastAPI + LiteRT (38 classes)</text>
+    <text x="20" y="144" fill="#38BDF8" font-family="'Cascadia Code', monospace" font-size="12" font-weight="700">Offline Flutter · 13 Indian languages</text>
+  </g>
+
+  <!-- Card 3: Techfest IIT Bombay -->
+  <g transform="translate(816, 6)">
+    <rect width="384" height="168" rx="14" fill="url(#bg-e)" stroke="#A78BFA" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle class="pulse" cx="24" cy="28" r="4.5" fill="#A78BFA"/>
+    <text x="38" y="32" fill="#A78BFA" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">JAN 2025 – MAR 2025</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="19" font-weight="800">AI Intern — Techfest IITB</text>
+    <text x="20" y="90" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Built Sports-AI conversational chatbot</text>
+    <text x="20" y="112" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">React · Framer Motion · Express · MongoDB</text>
+    <text x="20" y="144" fill="#C4B5FD" font-family="'Cascadia Code', monospace" font-size="12" font-weight="700">Full-stack conversational AI system</text>
+  </g>
+</svg>
