@@ -14,7 +14,7 @@ My first robot had one job. Stop before it hit a wall. I wired an ultrasonic sen
 
 <img src="./road.gif" width="100%" alt="My journey from an Arduino car in 2024 to a national hackathon win and a lead developer role in 2026">
 
-I study **Information Technology at PCCOE, Pune** · Class of **2028** · **9.28/10 CGPA**. I ranked first in my department after my first year.
+I study **Information Technology at PCCOE, Pune** · Class of **2028** · **9.28/10 CGPA**. I am one of the Topper in my department.
 
 ## Selected work
 
