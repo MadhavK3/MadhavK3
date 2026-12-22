@@ -1,105 +1,87 @@
-<div align="center">
+<img src="./sunset.gif" width="100%" alt="Madhav Khobare — Software Engineer and Startup Builder">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.svg" />
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
-  <img src="assets/hero.svg" alt="Madhav Khobare — AI, Full-Stack, Flutter &amp; IoT Builder" width="100%" />
-</picture>
-
-<br />
-
-<h3>Building end-to-end systems across AI, Mobile, Full-Stack, 3D &amp; IoT.</h3>
-
-<p>
-  Pune, India &nbsp;·&nbsp; B.Tech IT, PCCOE '28 (<strong>CGPA 9.28 · Dept Topper</strong>) &nbsp;·&nbsp; <strong>Open to Internships &amp; SWE Roles</strong>
+<p align="center">
+  <a href="#selected-work"><b>Projects</b></a> &nbsp; ✦ &nbsp;
+  <a href="#experience"><b>Experience</b></a> &nbsp; ✦ &nbsp;
+  <a href="#toolkit"><b>Toolkit</b></a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/madhav-khobare/"><b>LinkedIn</b></a> &nbsp; ✦ &nbsp;
+  <a href="mailto:madhavkhobare@gmail.com"><b>Email</b></a>
 </p>
 
-<a href="mailto:madhavkhobare@gmail.com"><img src="https://img.shields.io/badge/Email-madhavkhobare%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-<a href="https://in.linkedin.com/in/madhav-khobare"><img src="https://img.shields.io/badge/LinkedIn-madhav--khobare-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/MadhavK3/"><img src="https://img.shields.io/badge/LeetCode-MadhavK3-0D1117?style=for-the-badge&logo=leetcode&logoColor=F59E0B" alt="LeetCode" /></a>
-<a href="https://www.codechef.com/users/madhavk3"><img src="https://img.shields.io/badge/CodeChef-madhavk3-0D1117?style=for-the-badge&logo=codechef&logoColor=10B981" alt="CodeChef" /></a>
-<a href="https://codolio.com/profile/MadhavK3/devStats/github"><img src="https://img.shields.io/badge/Codolio-MadhavK3-0D1117?style=for-the-badge&logo=codecrafters&logoColor=38BDF8" alt="Codolio" /></a>
+## Hi, I’m Madhav 👋
 
-</div>
+My first robot had one job. Stop before it hit a wall. I wired an ultrasonic sensor to an Arduino and wrote the C++ that turned an echo into a braking decision. Two years later, I was leading development of the apps that connect riders and drivers at **GatiGo Pink**.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="./road.gif" width="100%" alt="My journey from an Arduino car in 2024 to a national hackathon win and a lead developer role in 2026">
 
-<h2 align="center">Experience</h2>
+I study **Information Technology at PCCOE, Pune** · Class of **2028** · **9.28/10 CGPA**. I ranked first in my department after my first year.
 
-<div align="center">
-  <img src="assets/experience-3d.svg" alt="Experience: GatiGo Pink, PCCOE R&amp;D Cell, Techfest IIT Bombay" width="100%" />
-</div>
+## Selected work
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<a href="https://github.com/MadhavK3/niriksha"><img src="./niriksha.gif" width="100%" alt="Niriksha — three ESP32 nodes monitor six hazards. Signals travel from sensors through a gateway to a local alert."></a>
 
-<h2 align="center">Featured Systems</h2>
-
-<div align="center">
-  <a href="https://github.com/MadhavK3/niriksha"><img src="assets/niriksha.svg" width="405" alt="NIRIKSHA: disaster alerts with no internet needed" /></a>
-  <a href="https://github.com/MadhavK3/civic_voice"><img src="assets/civic-voice.svg" width="405" alt="Civic Voice: government services, just by asking" /></a>
-  <a href="https://github.com/MadhavK3/WeedSight-AI"><img src="assets/weedsight.svg" width="405" alt="WeedSight AI: spots 15 weed species for smart spraying" /></a>
-  <a href="https://github.com/MadhavK3/Nivora"><img src="assets/nivora.svg" width="405" alt="Nivora: a coding workstation inside your phone" /></a>
-  <a href="https://github.com/MadhavK3/UCSN"><img src="assets/indradhanu.svg" width="405" alt="Indradhanu: a 3D city for testing climate ideas" /></a>
-  <a href="https://github.com/MadhavK3/UIIS---Urban-Issues-Intelligent-System"><img src="assets/uiis.svg" width="405" alt="UIIS: RoBERTa + Gemini + SHA-256 PoW GIS" /></a>
-</div>
-
-<br />
-
-<div align="center">
-  <strong>Live Demos &amp; Video:</strong>
-  <a href="https://om29dev.github.io/niriksha/">NIRIKSHA Simulation</a> &nbsp;·&nbsp;
-  <a href="https://youtu.be/6tekVWPuZZ4">Indradhanu 3D Video</a> &nbsp;·&nbsp;
-  <a href="https://om29dev.github.io/Pandharpur-City-Simulator/">Pandharpur 3D</a>
-</div>
-
-<br />
+**What happens when the flood takes out the internet?** For [Niriksha](https://github.com/MadhavK3/niriksha), I linked three ESP32 nodes so warnings could still reach a local dashboard. Our team took the working prototype to IEEE INV.ENT 2026 and placed third.
 
 <details>
-<summary><strong>More Builds &amp; Tech Stack Breakdown</strong></summary>
-<br />
+<summary><b>Follow a reading through the system</b></summary>
 
-| Project | Highlights | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **DBMS Visual Lab** | SQL execution visualizer, `UNF → 3NF` lab, ER-to-SQL builder | `React`, `Zustand`, `Framer Motion` | [Repo](https://github.com/MadhavK3/DBMS-visual-Lab) |
-| **FinMate** | AI finance &amp; investing app, SMS auto-import, Gemini insights | `Flutter`, `FastAPI`, `Gemini`, `SQLite` | [Repo](https://github.com/MadhavK3/FinMate) |
-| **Clubmate** | AI club &amp; event platform, 7-role RBAC, WebSockets, Supabase | `Flutter`, `Riverpod`, `FastAPI`, `Supabase` | [Repo](https://github.com/MadhavK3/Clubmate) |
-| **MCQ Exam Suite** | Proctored fullscreen exam app, PDFBox, RBAC, CSV export | `Java 25`, `Spring Boot 3.5`, `MySQL`, `Swing` | [Repo](https://github.com/MadhavK3/JAVA-Based-Advanced-Quiz-Platform) |
-| **Pandharpur 3D** | 3D pilgrimage city + 7-algorithm DAA pathfinding &amp; MST lab | `React 19`, `Three.js`, `Zustand`, `Vite` | [Repo](https://github.com/MadhavK3/Pandharpur-City-Simulator) |
-| **AlgoVision** | Sorting, graph (BFS/DFS) &amp; pathfinding visualizer + Web Audio | `React 19`, `Vite`, `Tailwind`, `Framer Motion` | [Repo](https://github.com/MadhavK3/AlgoVision) |
-| **Achieva &amp; Sports-AI** | Coding prep tracker (`Achieva`) + Techfest IITB chatbot (`Sports-AI`) | `Node.js`, `Express`, `React`, `MongoDB` | [Achieva](https://github.com/MadhavK3/Achieva) · [Sports-AI](https://github.com/MadhavK3/Sports-AI) |
+```mermaid
+flowchart LR
+    A[Sensor node A] -->|Wireless mesh| G[ESP32 gateway]
+    B[Sensor node B] -->|Wireless mesh| G
+    G -->|MQTT| F[Local FastAPI service]
+    F -->|WebSocket| D[React dashboard]
+```
+
+Water level alone can’t tell you whether floodwater is electrified. I used Kalman filtering to smooth noisy readings and combined water and voltage signals to flag potential danger. Keeping the alert path local meant the dashboard could still receive warnings during an internet outage.
+
+[Explore the team repository](https://github.com/om29dev/niriksha)
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<a href="https://github.com/MadhavK3/WeedSight-AI"><img src="./bench.gif" width="100%" alt="WeedSight AI CPU benchmark — 31.2 to 41.4 frames per second, a 32.7% throughput increase"></a>
 
-<h2 align="center">Tech Stack</h2>
+**Could a smaller detector process more video on the same CPU?** I benchmarked seven [WeedSight AI](https://github.com/MadhavK3/WeedSight-AI) variants. The smallest used **65% fewer parameters** and processed **10.2 more frames per second**. At those rates, 1,000 frames take about 24 seconds instead of 32.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts,dart,react,nextjs,tailwind,mui,threejs,flutter,nodejs,express,fastapi,spring,pytorch,opencv,sklearn,postgres,mysql,mongodb,sqlite,supabase,firebase,aws,gcp,docker,nix,githubactions,arduino,postman,git,github,vscode&perline=18" alt="Technical Skills Icons" />
-</div>
+<a href="https://github.com/MadhavK3/civic_voice"><img src="./civic.gif" width="100%" alt="Civic Voice — a voice assistant for English, Hindi, Marathi and Tamil"></a>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+**Can you apply for a government service by speaking your own language?** I co-developed [Civic Voice](https://github.com/MadhavK3/civic_voice), a Flutter app that helps people check scheme eligibility and draft a PAN application by voice. AWS Lambda connects the app to Amazon Bedrock.
 
-<h2 align="center">Leadership &amp; Recognition</h2>
+## Experience
 
-<div align="center">
-  <img src="assets/medal.svg" width="76" alt="Award Medal" /><br />
-  <strong>Head of Operations</strong> @ MLSC PCCOE (1,000+ registrations) &nbsp;·&nbsp; <strong>Vice President</strong> @ IEEE ITSoc PCCOE &nbsp;·&nbsp; <strong>Google Student Ambassador</strong> (Gemini)<br />
-  <strong>1st Prize</strong> Alphabyte 3.0 &nbsp;·&nbsp; <strong>AUD 750 Grant</strong> La Trobe University &nbsp;·&nbsp; <strong>3rd Prize</strong> IEEE Inv.Ent 2025 &amp; 2026 &nbsp;·&nbsp; <strong>Top Innovator</strong> AI for Bharat (AWS)<br />
-  <strong>9+ National Hackathon Finalist</strong> &nbsp;·&nbsp; <strong>IT Dept Topper</strong> (CGPA 9.28 · SGPA 9.6) &nbsp;·&nbsp; <strong>HackerRank 4⭐</strong>
-</div>
+<img src="./night-ride.gif" width="100%" alt="A pink electric rickshaw travels through a pixel-art city at night. GatiGo Pink delivered GPS updates in under three seconds.">
 
-<img src="assets/divider.svg" width="100%" alt="" />
+**Lead Developer · GatiGo Pink** &nbsp; / &nbsp; Sep – Nov 2026  
+I led development of the rider and driver apps and built the admin dashboard and website. Firebase and Google Cloud Functions delivered GPS updates in under three seconds.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MadhavK3&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=10B981&text_color=E6EDF3" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadhavK3&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3" alt="Top Languages" height="170" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=MadhavK3&theme=dark&hide_border=true&background=0D1117&stroke=30363D&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
-</div>
+**Software Engineering Intern · PCCOE R&D Cell** &nbsp; / &nbsp; May – Jul 2026  
+For KrishiMitra, I connected a soil probe to FastAPI and streamed seven readings every five seconds. I built a Flutter app in 13 Indian languages that kept the latest sample available offline.
 
-<br />
+**AI Intern · My Job Grow × Techfest, IIT Bombay** &nbsp; / &nbsp; Jan – Mar 2025  
+I built [Sports-AI](https://github.com/MadhavK3/Sports-AI), a React chatbot for four sports, with an Express API and MongoDB for conversation history.
 
-<div align="center">
-  <img src="assets/footer.svg" alt="Madhav Suresh Khobare Footer" width="100%" />
-</div>
+## Toolkit
+
+<img src="./tools.gif" width="100%" alt="Rotating skill globe with Flutter, React, TypeScript, Node.js, FastAPI, Firebase, Python, PyTorch, OpenCV, ESP32, Arduino and MQTT">
+
+## Beyond the code
+
+- **First place · Alphabyte 3.0** — I helped Team Hustlers shape the product idea and user flow during a 24-hour national hackathon.
+- **AUD 750 grant · La Trobe University** — Our team secured funding for Civic Aegis, a flood and electrical safety project.
+- **Campus leadership** — I serve as Co-Chair of IEEE ITSoc PCCOE and Head of Operations at the Microsoft Learn Student Chapter, where I coordinate workshops and hackathons.
+
+<details>
+<summary><b>✦ Unlock a bonus build</b></summary>
+
+<img src="./engineering.gif" width="100%" alt="An animated circuit board with my initials on a floating chip">
+
+My favorite design question is **what should still work when the network disappears?** For KrishiMitra, it was the farmer’s last soil reading. For Niriksha, it was the warning itself.
+
+[Show me a problem you’re working on →](mailto:madhavkhobare@gmail.com?subject=Offline%20engineering)
+
+</details>
+
+---
+
+**Building something that needs to work offline or run on a small device?**  
+I’d love to hear about it. [Email me](mailto:madhavkhobare@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/madhav-khobare/)
